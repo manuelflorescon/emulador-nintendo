@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.RetroEmu" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <item name="colorPrimary">#5B3FBF</item>
+        <item name="colorPrimaryDark">#3A2785</item>
+        <item name="colorAccent">#E0457B</item>
+    </style>
+
+    <style name="Theme.RetroEmu.Game" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>
