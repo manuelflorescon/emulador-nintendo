@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <Button
+        android:id="@+id/addRomButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar ROM" />
+
+    <TextView
+        android:id="@+id/emptyText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:gravity="center"
+        android:text="Toca «Agregar ROM» para importar juegos de NES, Super Nintendo, Nintendo 64 o Game Boy Advance (.nes .smc .sfc .n64 .z64 .v64 .gba .rom .zip)." />
+
+    <ListView
+        android:id="@+id/romList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</LinearLayout>
